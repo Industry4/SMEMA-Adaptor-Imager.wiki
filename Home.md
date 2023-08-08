@@ -10,6 +10,8 @@ _The following tutorial is based on Microsoft Windows._
 8. Storage Option: select the USB Memory Stick.
 9. Click `Write`.
 10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC, an `Boot` drive should appear in 'My Computer'.
+11. **Insert the USB Memory Stick into the Blue USB port of the Adaptor. Wait. After a while the LEDs should Fast-Flash Red and Green.**
+12. Press the Button to shut down the Adaptor.
 
 You are now ready to conduct a Operating System Image upgrade:
 
